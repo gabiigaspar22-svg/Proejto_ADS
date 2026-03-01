@@ -1,0 +1,7 @@
+Nova funcionalidade para o projeto
+Criar uma tela com informações de clientes e fornecedores 
+exemplos de dados 
+CNPJ
+razão social
+endereço completo
+telefone e email para contato
